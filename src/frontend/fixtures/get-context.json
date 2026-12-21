@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "summary": "You are viewing issue FF-101 in project FF.",
+  "data": {
+    "product": "jira",
+    "projectKey": "FF",
+    "issueKey": "FF-101",
+    "pageId": null
+  },
+  "asOf": "2026-12-21T10:15:00Z",
+  "partial": false,
+  "source": "live"
+}

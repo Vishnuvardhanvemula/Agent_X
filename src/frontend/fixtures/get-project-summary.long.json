@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "summary": "Project FF has 24 items: 6 high risk, 9 medium and 9 low. Top risk is FF-101.",
+  "data": {
+    "projectKey": "FF",
+    "counts": {
+      "total": 24,
+      "high": 6,
+      "medium": 9,
+      "low": 9
+    },
+    "top": [
+      { "issueKey": "FF-101", "title": "Payment webhook retries fail after gateway timeout when the provider returns a slow response during checkout confirmation and the retry worker drops the queued event", "score": 93 },
+      { "issueKey": "FF-102", "title": "Refund job skips orders paid by UPI and leaves customers waiting for manual review by the support team", "score": 82 },
+      { "issueKey": "FF-103", "title": "Checkout confirmation email missing coupon code and the correct delivery date for express orders", "score": 78 },
+      { "issueKey": "FF-104", "title": "Cart totals differ after currency switch when the page keeps the old exchange rate from the first load", "score": 74 },
+      { "issueKey": "FF-105", "title": "Order history page shows duplicate entries after a page refresh on a slow mobile connection", "score": 71 },
+      { "issueKey": "FF-106", "title": "Session token is not refreshed after a password change in another tab on the same browser", "score": 70 },
+      { "issueKey": "FF-107", "title": "Search suggestions time out on mobile when the catalog service returns more than fifty results", "score": 68 },
+      { "issueKey": "FF-108", "title": "Gift card balance is not reduced after a partial refund is processed from the admin panel", "score": 66 },
+      { "issueKey": "FF-109", "title": "Invoice PDF shows the old billing address after a customer edits the address on the account page", "score": 61 },
+      { "issueKey": "FF-110", "title": "Saved card list does not refresh after a card is removed from the customer profile settings", "score": 58 },
+      { "issueKey": "FF-111", "title": "Product page image gallery loads the wrong thumbnail after switching between colour options", "score": 55 },
+      { "issueKey": "FF-112", "title": "Promo code field accepts expired codes during the checkout review step on the payment page", "score": 52 },
+      { "issueKey": "FF-113", "title": "Order tracking link points to the old logistics partner after a shipment is split in two parts", "score": 49 },
+      { "issueKey": "FF-114", "title": "Wishlist button shows the item as saved after the customer clears the browser storage", "score": 45 },
+      { "issueKey": "FF-115", "title": "Address autocomplete fills the city field with the postcode for international customers", "score": 41 },
+      { "issueKey": "FF-116", "title": "Store pickup option disappears when the cart has more than twenty items in total", "score": 38 },
+      { "issueKey": "FF-117", "title": "Newsletter signup form on the checkout page submits twice when the user clicks fast", "score": 35 },
+      { "issueKey": "FF-118", "title": "Tax line on the cart page is rounded differently from the value on the final invoice", "score": 31 },
+      { "issueKey": "FF-119", "title": "Recently viewed products section repeats the same item three times after login", "score": 28 },
+      { "issueKey": "FF-120", "title": "Currency selector resets to the default value after the page is reloaded", "score": 24 },
+      { "issueKey": "FF-121", "title": "Update invoice footer address to match the new registered office location", "score": 21 },
+      { "issueKey": "FF-122", "title": "Rename the delivery options label on the help centre page for clarity", "score": 17 },
+      { "issueKey": "FF-123", "title": "Remove an unused image from the home page banner asset folder", "score": 12 },
+      { "issueKey": "FF-124", "title": "Fix a small typing mistake in the terms page footer text", "score": 6 }
+    ]
+  },
+  "asOf": "2026-12-21T10:15:00Z",
+  "partial": false,
+  "source": "cache"
+}

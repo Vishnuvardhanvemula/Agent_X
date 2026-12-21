@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "summary": "First run: no cached results for project FF yet.",
+  "data": {
+    "projectKey": "FF",
+    "counts": {
+      "total": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "top": []
+  },
+  "asOf": "2026-12-21T10:15:00Z",
+  "partial": false,
+  "source": "live"
+}

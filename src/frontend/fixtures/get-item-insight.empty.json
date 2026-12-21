@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "summary": "No insight stored yet for FF-101.",
+  "data": {
+    "issueKey": "FF-101",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "untrustedText": {
+      "title": ""
+    }
+  },
+  "asOf": "2026-12-21T10:15:00Z",
+  "partial": false,
+  "source": "live"
+}

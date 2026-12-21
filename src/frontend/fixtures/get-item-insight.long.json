@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "summary": "FF-101 is high risk (score 91): a long running payment retry failure with many linked checkout issues, overdue dates and several missing updates keeps blocking the release of the checkout flow for the holiday sale.",
+  "data": {
+    "issueKey": "FF-101",
+    "score": 91,
+    "level": "high",
+    "reasons": [
+      "Due date passed 9 days ago and status is still In progress with no owner change since the sprint started.",
+      "Blocks seven other checkout issues, including two items the team marked as release blockers for the holiday sale.",
+      "No comment or update in the last 12 days, even though the issue was mentioned in three separate stand-up notes.",
+      "The linked incident shows four repeat gateway timeouts in production during the last payment provider maintenance window.",
+      "Two dependency issues in the same epic were moved to the next sprint, which pushes the retry work past the freeze date.",
+      "The issue description contains a very long pasted log of failed webhook calls that was truncated before analysis."
+    ],
+    "untrustedText": {
+      "title": "Payment webhook retries fail after gateway timeout when the provider returns a slow response during checkout confirmation and the retry worker drops the queued event"
+    }
+  },
+  "asOf": "2026-12-21T10:15:00Z",
+  "partial": false,
+  "source": "cache"
+}

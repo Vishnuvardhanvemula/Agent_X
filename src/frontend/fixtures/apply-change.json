@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "summary": "Applied the recommended change to FF-101 and recorded it in the audit log.",
+  "data": {
+    "issueKey": "FF-101",
+    "changed": ["labels", "comment"],
+    "auditId": "aud_7f3a91"
+  },
+  "asOf": "2026-12-21T10:15:00Z",
+  "partial": false,
+  "source": "live"
+}

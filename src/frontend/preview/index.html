@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Forge panel preview</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #172b4d;
+        background: #f1f2f4;
+      }
+      #state-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        padding: 10px 14px;
+        background: #fff;
+        border-bottom: 1px solid #dcdfe4;
+        font-size: 13px;
+      }
+      .state-label { color: #44546f; font-weight: 600; }
+      .state-link {
+        padding: 3px 10px;
+        border: 1px solid #dcdfe4;
+        border-radius: 12px;
+        color: #172b4d;
+        text-decoration: none;
+        text-transform: capitalize;
+      }
+      .state-link-active { background: #0c66e4; border-color: #0c66e4; color: #fff; }
+      #panel-wrap { max-width: 420px; margin: 20px auto; background: #fff; border: 1px solid #dcdfe4; border-radius: 8px; min-height: 480px; }
+      .box { display: block; }
+      .pad-space-150 { padding: 12px; }
+      .pad-space-200 { padding: 16px; }
+      .box[data-surface] { background: #f7f8f9; border-radius: 4px; }
+      .stack { display: flex; flex-direction: column; }
+      .inline { display: flex; flex-wrap: wrap; }
+      .heading { margin: 0; color: #172b4d; }
+      .heading-h4 { font-size: 16px; line-height: 22px; font-weight: 600; }
+      .heading-h5 { font-size: 14px; line-height: 20px; font-weight: 600; }
+      .heading-h6 { font-size: 13px; font-weight: 600; }
+      .text { font-size: 14px; line-height: 20px; }
+      .text-small { font-size: 12px; line-height: 16px; color: #44546f; }
+      .btn { font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 3px; border: 1px solid #dcdfe4; background: #fff; color: #172b4d; cursor: pointer; }
+      .btn:hover { background: #f1f2f4; }
+      .btn:focus-visible { outline: 2px solid #0c66e4; outline-offset: 2px; }
+      .btn-primary { background: #0c66e4; border-color: #0c66e4; color: #fff; }
+      .btn-primary:hover { background: #0055cc; }
+      .btn-subtle { background: transparent; border-color: transparent; }
+      .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+      .lozenge { display: inline-block; font-size: 11px; font-weight: 700; line-height: 16px; padding: 0 6px; border-radius: 3px; text-transform: uppercase; white-space: nowrap; }
+      .lozenge-default { background: #dcdfe4; color: #172b4d; }
+      .lozenge-success { background: #dcfff1; color: #216e4e; }
+      .lozenge-moved { background: #fff7d6; color: #7f5f01; }
+      .lozenge-removed { background: #ffeceb; color: #ae2a19; }
+      .lozenge-inprogress { background: #e9f2ff; color: #0055cc; }
+      .section-message { padding: 10px 12px; border-radius: 4px; border-left: 4px solid #0c66e4; background: #e9f2ff; font-size: 13px; }
+      .section-message-title { font-weight: 600; margin-bottom: 2px; }
+      .section-message-information { border-color: #0c66e4; background: #e9f2ff; }
+      .section-message-success { border-color: #22a06b; background: #dcfff1; }
+      .section-message-warning { border-color: #e2b203; background: #fff7d6; }
+      .section-message-error { border-color: #c9372c; background: #ffeceb; }
+      .spinner { display: inline-block; width: 20px; height: 20px; border: 2px solid #dcdfe4; border-top-color: #0c66e4; border-radius: 50%; animation: spin 0.8s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .empty-state { text-align: center; padding: 24px 12px; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+      .empty-state p { margin: 0; color: #44546f; }
+      .table { width: 100%; border-collapse: collapse; font-size: 12px; table-layout: fixed; }
+      .table th { text-align: left; color: #44546f; font-weight: 600; padding: 6px 4px; border-bottom: 1px solid #dcdfe4; }
+      .table td { padding: 6px 4px; border-bottom: 1px solid #f1f2f4; vertical-align: top; overflow-wrap: anywhere; }
+      .table th:nth-child(1), .table td:nth-child(1) { width: 58px; }
+      .table th:nth-child(3), .table td:nth-child(3) { width: 40px; }
+      .table th:nth-child(4), .table td:nth-child(4) { width: 74px; }
+    </style>
+  </head>
+  <body>
+    <div id="state-bar"></div>
+    <div id="panel-wrap"><div id="root"></div></div>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "summary": "Project FF has 14 items: 3 high risk, 5 medium and 6 low. Top risk is FF-101.",
+  "data": {
+    "projectKey": "FF",
+    "counts": {
+      "total": 14,
+      "high": 3,
+      "medium": 5,
+      "low": 6
+    },
+    "top": [
+      {
+        "issueKey": "FF-101",
+        "title": "Payment webhook retries fail after gateway timeout",
+        "score": 82
+      },
+      {
+        "issueKey": "FF-104",
+        "title": "Checkout confirmation email missing coupon code",
+        "score": 71
+      },
+      {
+        "issueKey": "FF-109",
+        "title": "Refund job skips orders paid by UPI",
+        "score": 64
+      },
+      {
+        "issueKey": "FF-112",
+        "title": "Cart totals differ after currency switch",
+        "score": 48
+      },
+      {
+        "issueKey": "FF-118",
+        "title": "Search suggestions time out on mobile",
+        "score": 32
+      },
+      {
+        "issueKey": "FF-121",
+        "title": "Update invoice footer address",
+        "score": 12
+      }
+    ]
+  },
+  "asOf": "2026-12-21T10:15:00Z",
+  "partial": false,
+  "source": "cache"
+}

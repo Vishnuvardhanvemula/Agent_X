@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "summary": "FF-101 is high risk (score 82). Partial result: some checks did not finish in time.",
+  "data": {
+    "issueKey": "FF-101",
+    "score": 82,
+    "level": "high",
+    "reasons": [
+      "Due date passed 2 days ago and status is still In progress.",
+      "Blocks two other checkout issues (FF-104, FF-109)."
+    ],
+    "untrustedText": {
+      "title": "Payment webhook retries fail after gateway timeout"
+    }
+  },
+  "asOf": "2026-12-21T10:15:00Z",
+  "partial": true,
+  "source": "live"
+}
